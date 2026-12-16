@@ -2,29 +2,39 @@
 
 ## Project Overview
 
-This is a hands-on manual software testing project conducted on the Swag Labs e-commerce web application.
+An independent, hands-on manual software testing project conducted on the Swag Labs e-commerce application.
 
-The project demonstrates practical knowledge of the Software Testing Life Cycle (STLC), test case design, test execution, defect management, regression testing and test closure reporting.
+This project demonstrates practical knowledge of the Software Testing Life Cycle (STLC), functional testing, test execution, defect management, regression testing and test closure reporting.
 
 **Application:** https://www.saucedemo.com/
 
-## Testing Objectives
+## Test Execution Results
 
-- Verify application functionality.
-- Validate positive and negative scenarios.
-- Identify and document software defects.
-- Validate end-to-end customer journeys.
-- Identify potential usability improvements.
+| Metric | Result |
+|---|---:|
+| Active Test Cases | 107 |
+| Total Test Executions | 108 |
+| Passed | 100 |
+| Failed | 8 |
+| Blocked | 0 |
+| Not Executed | 0 |
+| Execution Completion | 100% |
+| Pass Rate | 92.59% |
+| Distinct Bug Reports | 6 |
+| Enhancement Requests | 2 |
+| Completed Test Cycles | 2 |
+
+The execution total includes one archived test case retained in the execution history.
 
 ## Tools and Technologies
 
 | Tool | Purpose |
 |---|---|
-| Jira | Defect tracking and management |
-| Zephyr | Test case management and execution |
-| Google Chrome | Web application testing |
-| GitHub | QA portfolio documentation |
-| Spreadsheets | Test documentation and reporting |
+| Jira | Defect Tracking and Management |
+| Zephyr | Test Case Management and Execution |
+| Google Chrome | Web Application Testing |
+| Excel | Test Documentation and Reporting |
+| GitHub | Portfolio Documentation |
 
 ## Testing Types
 
@@ -53,27 +63,40 @@ The project demonstrates practical knowledge of the Software Testing Life Cycle 
 
 ## Project Documentation
 
-- Test Cases
-- Test Execution Summary
-- Detailed Test Execution Report
-- Bug and Enhancement Reports
-- Test Closure Report
-- Screenshots and Testing Evidence
+| Document | File |
+|---|---|
+| Test Cases | [View Test Cases](Swag_Labs_Test_Cases.xlsx) |
+| Execution Summary | [View Summary](Swag_Labs_Test_Execution_Summary.pdf) |
+| Detailed Execution Report | [View Detailed Report](Swag_Labs_Detailed_Test_Execution_Report.xlsx) |
+| Defect Register | [View Bugs and Enhancements](Swag_Labs_Bugs_and_Enhancements.csv) |
+| Test Closure Report | [View Closure Report](Swag_Labs_QA_Test_Closure_Report_V2.pdf) |
+
+## Testing Evidence
+
+- [Locked User Login](LockedUser_login.png)
+- [Problem User Behaviour](ProblemUserLogin.png)
+- [Reset App State Issue](ResetAppStateNotWorking.png)
+- [Multiple Product Selection](MultipleItemsSelection.png)
+- [Missing Customer Information](CustomerInfoNotDisplayed.png)
+
+Additional screen recording evidence is available in the repository.
 
 ## Skills Demonstrated
 
-- Software Testing Life Cycle (STLC)
 - Test Scenario Identification
 - Test Case Design and Execution
+- Defect Identification and Reporting
 - Expected vs Actual Result Validation
-- Defect Reporting
-- Test Management
+- Test Management using Zephyr
+- Defect Management using Jira
 - Regression Testing
-- Test Closure Documentation
+- Test Closure Reporting
 
-## Project Disclaimer
+## Project Limitations
 
-This is an independent learning and portfolio project conducted on a publicly available demonstration application.
+This is a personal learning project conducted on a public demonstration application. Detailed step-by-step scripts are limited.
+
+Reported defects remain subject to triage and requirements verification. Execution completion does not imply production release approval.
 
 ## About Me
 
@@ -85,5 +108,4 @@ MSc Cyber Security Management Graduate
 
 University of Law, United Kingdom
 
-**LinkedIn:**  
-https://www.linkedin.com/in/vineethkumarmallipeddi
+**LinkedIn:** https://www.linkedin.com/in/vineethkumarmallipeddi
