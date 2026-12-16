@@ -1,0 +1,133 @@
+﻿Issue key,Summary,Issue Type,Status,Priority,Resolution,Labels,Description,Environment,Created,Updated
+ECW-1,ECW-T7 (1.0)-Incorrect product images displayed for all six products when logged in as problem_user,Bug,To Do,Medium,,,"Steps to Reproduce:
+
+# Navigate to [https://www.saucedemo.com/|https://www.saucedemo.com/|smart-link] .
+# Enter the username {{problem_user}}.
+# Enter the password {{secret_sauce}}.
+# Click the Login button.
+# Navigate to the Products page after successful authentication.
+# Observe the images displayed for all six products.
+
+
+
+*Expected Result:*
+Each product should display an appropriate image that accurately represents the corresponding product.
+
+*Actual Result:*
+All six products display the same dog photograph instead of their corresponding product images.",,15/Dec/26 4:01 PM,15/Dec/26 4:01 PM
+ECW-4,"Product buttons do not revert to ""Add to cart"" after clicking Reset App State.",Bug,To Do,Medium,,,"*Bug Type:* Functional / UI State Inconsistency.
+
+*Steps to Reproduce:*
+
+# Navigate to [https://www.saucedemo.com/|https://www.saucedemo.com/|smart-link] .
+# Log in using valid credentials.
+# Add multiple products to the shopping cart.
+# Open the hamburger navigation menu.
+# Click ""Reset App State"".
+# Close the navigation menu.
+# Observe the shopping cart and the buttons on the Products page.
+
+*Expected Result:*
+The shopping cart should be cleared, the cart count should reset, and all previously selected products should display the ""Add to cart"" button.
+
+*Actual Result:*
+The shopping cart was cleared successfully. However, previously selected products continued to display the ""Remove"" button instead of reverting to ""Add to cart"".
+
+[Screenshot reference omitted from public export]",,15/Dec/26 5:11 PM,15/Dec/26 5:11 PM
+ECW-5,Duplicate products are displayed in the Dynamic Catalog after lazy loading.,Bug,To Do,Medium,,,"*Steps to Reproduce:*
+
+# Navigate to [https://www.saucedemo.com/|https://www.saucedemo.com/|smart-link] .
+# Log in using valid credentials.
+# Open the hamburger navigation menu.
+# Expand the Dynamic Catalog option.
+# Select Lazy Load.
+# Scroll down the catalogue to trigger additional product loading.
+# Observe the newly loaded products.
+# Compare the product names, sizes and prices with previously displayed products.
+
+*Expected Result:*
+Additional unique products or product variants should load as the user scrolls. Previously loaded products should not be duplicated within the catalogue unless repeated entries are an intended feature.
+
+*Actual Result:*
+Multiple identical products with the same names, sizes and prices were displayed repeatedly after lazy loading.
+
+*Impact:*
+Duplicate product listings may confuse users, reduce catalogue usability, increase unnecessary scrolling and negatively affect the browsing experience.",,15/Dec/26 5:58 PM,15/Dec/26 5:58 PM
+ECW-6,Session timedout automatically while using for 10 minutes.,Bug,To Do,Medium,,,"*Steps to Reproduce:*
+
+# Navigate to [https://www.saucedemo.com/|https://www.saucedemo.com/|smart-link] .
+# Log in using valid credentials.
+# Continue interacting with the application.
+# Observe the session behavior for  10 during continuous usage.
+#  The application unexpectedly redirects the user to the login page.",,15/Dec/26 11:26 PM,15/Dec/26 11:26 PM
+ECW-7,Unable to add multiple quantities of the same product to the shopping cart.,Task,To Do,Medium,,Improvement,"*Steps to Reproduce:*
+
+# Navigate to [https://www.saucedemo.com/|https://www.saucedemo.com/|smart-link] .
+# Log in using valid credentials.
+# Select a product and click Add to cart.
+# Attempt to add another quantity of the same product.
+# Navigate to the shopping cart.
+# Check whether the product quantity can be increased.
+
+*Expected Result:*
+The user should be able to add multiple quantities of the same product. The product quantity, cart count and applicable order totals should update accordingly.
+
+*Actual Result:*
+The application allows only one quantity of each product. The user is unable to increase the quantity or add additional units of the same product either in the shopping page nor in the cart page.",,15/Dec/26 11:36 PM,15/Dec/26 11:36 PM
+ECW-8, Checkout accepts whitespaces input in all mandatory customer information fields.,Bug,To Do,Medium,,,"*Steps to Reproduce:*
+
+# Navigate to [https://www.saucedemo.com/|https://www.saucedemo.com/|smart-link] .
+# Log in using valid credentials.
+# Add a product to the shopping cart.
+# Navigate to the shopping cart.
+# Click Checkout.
+# Enter only spaces in the First Name field.
+# Enter only spaces in the Last Name field.
+# Enter only spaces in the Zip/Postal Code field.
+# Click the Continue button.
+# Observe the application behaviour.
+
+*Expected Result:*
+The application should reject whitespace-only input, display appropriate required-field validation messages and prevent navigation to the Checkout Overview page.
+
+*Actual Result:*
+The application accepted whitespace-only input in all three mandatory fields and successfully navigated to the Checkout Overview page without displaying any validation errors.",,15/Dec/26 11:59 PM,15/Dec/26 11:59 PM
+ECW-9,First Name and Last Name fields accept invalid numeric and special character values during checkout.,Bug,To Do,Medium,,,"*Steps to Reproduce:*
+
+# Navigate to [https://www.saucedemo.com/|https://www.saucedemo.com/|smart-link] .
+# Log in using valid credentials.
+# Add a product to the shopping cart.
+# Navigate to the shopping cart and click Checkout.
+# Enter numeric values (12345) in the First Name field.
+# Enter special characters (@#$%) in the Last Name field.
+# Enter a valid Zip/Postal Code.
+# Click the Continue button.
+# Observe the validation and navigation behaviour.
+# Repeat the test by swapping the numeric and special character values between the name fields.
+
+*Expected Result:*
+The application should reject invalid name values, display appropriate validation messages and prevent checkout continuation. Legitimate name characters, including supported hyphens and apostrophes, should be accepted.
+
+*Actual Result:*
+The First Name and Last Name fields accepted numeric values and special characters. Validation upon clicking Continue requires confirmation.",,16/Dec/26 12:08 AM,16/Dec/26 12:08 AM
+ECW-10,Display customer information on the Checkout Overview page,Task,To Do,Medium,,Improvement,"*Steps to Reproduce:*
+
+# Navigate to [https://www.saucedemo.com/|https://www.saucedemo.com/|smart-link] .
+# Log in using valid credentials.
+# Add products to the shopping cart.
+# Navigate to the shopping cart and click Checkout.
+# Enter valid First Name, Last Name and Zip/Postal Code.
+# Click Continue.
+# Observe the information displayed on the Checkout Overview page.
+
+*Current Behavior:*
+The Checkout Overview page does not visibly display the customer information entered during the previous checkout stage.
+
+*Proposed Enhancement:*
+Display a Customer Information section on the Checkout Overview page containing:
+
+* First Name
+* Last Name
+* Zip/Postal Code
+
+Provide an option to edit customer information before completing the order.",,16/Dec/26 12:24 AM,16/Dec/26 12:24 AM
